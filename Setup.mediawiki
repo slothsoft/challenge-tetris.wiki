@@ -18,8 +18,15 @@ __TOC__
 #: ''(When / if Eclipse gets Maven to work again (once upon a time that actually worked, I swear), you can just right click the project you want and press "Import Projects...".)''
 # Move to the Java perspective (click "Open Perspective" again and choose the one named "Java")
 
-= Eclipse =
+= Git =
 
-== Contribute Code ==
+How to contribute your own AI or fix bugs:
 
-TODO
+# Create a GitHub account
+# Go to the start page of the repository (<code>https://github.com/slothsoft/tetris-challenge</code>)
+# Click on "Fork" (top right) -> GitHub creates a copy of the repository in your account
+# Checkout, make changes, commit
+# Click "New pull request" (green button, center left in your repository)
+# Delete your own repository if you think you are finished
+
+I'll review your pull request as quickly as possible and merge it into the master branch.

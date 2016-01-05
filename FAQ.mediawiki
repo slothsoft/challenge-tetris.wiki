@@ -1,0 +1,41 @@
+__TOC__
+
+= What Are Some Useful Classes I Can Use? =
+
+I think some of these might be useful, but what do I know?
+
+* '''<code>ClonkChecker</code>''' - checks for "clonks" (i.e. a stone hitting the bottom of the board or another block)
+* '''<code>CollisionChecker</code>''' - checks for collisions with the wall or other blocks (left and right)
+* '''<code>PositionBasedStonePositioner</code>''' - another kind of stone positioner that allows you to return the position you want the stone on
+* '''<code>StonePositionerUtil</code>''' - some util methods to calculate scores for different kind of stone positions
+* '''<code>AbstractStonePositioner</code>''' - already implements <code>hashCode()</code>, <code>equals(...)</code> and <code>toString()</code>
+
+
+= How Do I Move My Stones? =
+
+You have two options: you can either implement the [https://github.com/slothsoft/puzzle/blob/master/tetris/src/main/java/de/slothsoft/tetris/StonePositioner.java StonePositioner] interface and request the move on the context:
+<source lang="java">
+public class MoveExamplePositioner implements StonePositioner {
+
+	@Override
+	public void position(Context context) {
+		// requests might get granted
+		context.requestMoveRight();
+		context.requestRotateLeft();
+	}
+}
+</source>
+
+Or you could implement the [https://github.com/slothsoft/puzzle/blob/master/tetris/src/main/java/de/slothsoft/tetris/PositionBasedStonePositioner.java PositionBasedStonePositioner] and just return a position:
+
+<source lang="java">
+public class MoveExamplePositioner implements PositionBasedStonePositioner{
+
+	@Override
+	public Position calculateTargetPosition(Context context) {
+		// this position is not absolute, if there is a block in the way,
+		// the stone will not move all the way
+		return new Position().xInBlocks(5).leftRotation(1);
+	}
+}
+</source>

@@ -43,3 +43,11 @@ I think some of these might be useful, but what do I know?
 * '''<code>PositionBasedStonePositioner</code>''' - another kind of stone positioner that allows you to return the position you want the stone on
 * '''<code>StonePositionerUtil</code>''' - some util methods to calculate scores for different kind of stone positions
 * '''<code>AbstractStonePositioner</code>''' - already implements <code>hashCode()</code>, <code>equals(...)</code> and <code>toString()</code>
+
+= How do I use Eclipse? =
+
+''See [[Setup#eclipse|Eclipse Setup]].''
+
+= How do I use Git? =
+
+''See [[Setup#git|Git Setup]].''

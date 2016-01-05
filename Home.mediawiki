@@ -1,0 +1,73 @@
+The Tetris challenge project is exactly what it says on the tin - a couple of classes to create a simple Tetris GUI which allows for anyone to create their own AI (artificial intelligence). Well, maybe not anyone, you need at least a basic understanding on how to program.
+
+There's a [[Tetris---FAQ|FAQ]] on how to use the API.
+
+__TOC__
+
+= How To Add Your Own AI =
+
+# Prepare an IDE of your choosing (I'm using [http://www.eclipse.org/ Eclipse], but honestly I can't blame you if you use something that works)
+# Create your own clone of the Git repository: <code>https://github.com/slothsoft/tetris-challenge.git</code> and import the project <code>tetris</code>
+# Create a new class that implements <code>StonePositioner</code> and put it into the folder <code>de.slothsoft.tetris.contrib</code> 
+
+<source lang="java">
+package de.slothsoft.tetris.contrib;
+
+import de.slothsoft.tetris.*;
+
+public class MyStonePositioner extends AbstractStonePositioner implements StonePositioner {
+
+	@Override
+	public String getDisplayName() {
+		return "My Stone Positioner";
+	}
+
+	@Override
+	public void position(Context context) {
+		// TODO: use context to move stone
+	}
+}
+</source>
+
+'''Your AI is now ready to be used!'''
+
+= Starting Points =
+
+Now that you have an AI of questionable usability, let's take a look at which class to start. There are three so far:
+
+* '''<code>Tetris</code>''' - starts a GUI for you to see how your AI performs (you can either change the used <code>StonePositioner</code> in the application or programmatically by setting <code>Tetris.POSITIONER</code>)
+* '''<code>TetrisBatch</code>''' - starts thousand games of Tetris to see how the AI performs in the long run
+* '''<code>TetrisHighscore</code>''' - starts thousand games of Tetris for '''all''' the AIs to see how your AI performs compared to others
+
+= Overview =
+
+== Basics ==
+
+These are the fundamental classes I used to create the application:
+
+[[http://slothsoft.de/media/images/wiki/tetris_overview.png]]
+
+The <code>Board</code> is the place where everything happens. <code>Stones</code> are similar to it in that they are made from <code>Blocks</code>, too. But in contrary to the <code>Board</code> they get dropped into the well. Both the <code>Board</code> and the current <code>Stone</code> are made public in the <code>StonePositioner.Context</code>, so that you can use it.
+
+I'll add JavaDoc later as needed, and the [[Tetris---FAQ|FAQ]] shows concrete code examples.
+
+== Scoring ==
+
+The scoring can be found in the <code>EventHandler</code> class and is as follows:
+
+* 1 line removed: 40 points
+* 2 lines removed: 100 points
+* 3 lines removed: 300 points
+* 4 lines removed: 1200 points
+
+= The Challenge =
+
+'''Create your own AI that performs better than the <code>ExampleStonePositioner</code>!'''
+
+You are not allowed any kind of changes outside your <code>StonePositioner</code> implementation (if you want to have multiple classes, you can create your own package, like <code>de.slothsoft.tetris.contrib.nifty</code> for the <code>NiftyStonePositioner</code>).
+
+''Of course anyone is allowed to fix bugs in the core framework.''
+
+If you have a good AI, push it back into this Git repository (don't forget some identifying JavaDoc or something), because then there might be the next challenge:
+
+'''Create your own AI that performs better than any other <code>StonePositioner</code>!'''

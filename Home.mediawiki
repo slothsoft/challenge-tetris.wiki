@@ -68,6 +68,10 @@ You are not allowed any kind of changes outside your <code>StonePositioner</code
 
 ''Of course anyone is allowed to fix bugs in the core framework.''
 
+If you're feeling adventurous, you might even feel up to this challenge:
+
+'''Create your own AI that works with funky stones!'''
+
 If you have a good AI, push it back into this Git repository (don't forget some identifying JavaDoc or something), because then there might be the next challenge:
 
 '''Create your own AI that performs better than any other <code>StonePositioner</code>!'''

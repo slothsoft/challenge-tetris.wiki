@@ -1,6 +1,6 @@
 The Tetris challenge project is exactly what it says on the tin - a couple of classes to create a simple Tetris GUI which allows for anyone to create their own AI (artificial intelligence). Well, maybe not anyone, you need at least a basic understanding on how to program.
 
-There's a [[Tetris---FAQ|FAQ]] on how to use the API.
+There's a [[FAQ|FAQ]] on how to use the API.
 
 __TOC__
 
@@ -49,7 +49,7 @@ These are the fundamental classes I used to create the application:
 
 The <code>Board</code> is the place where everything happens. <code>Stones</code> are similar to it in that they are made from <code>Blocks</code>, too. But in contrary to the <code>Board</code> they get dropped into the well. Both the <code>Board</code> and the current <code>Stone</code> are made public in the <code>StonePositioner.Context</code>, so that you can use it.
 
-I'll add JavaDoc later as needed, and the [[Tetris---FAQ|FAQ]] shows concrete code examples.
+I'll add JavaDoc later as needed, and the [[FAQ|FAQ]] shows concrete code examples.
 
 == Scoring ==
 

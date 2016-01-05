@@ -4,7 +4,7 @@ There's a [[FAQ|FAQ]] on how to use the API.
 
 __TOC__
 
-= How To Add Your Own AI =
+= Getting Started =
 
 # Prepare an IDE of your choosing (I'm using [http://www.eclipse.org/ Eclipse], but honestly I can't blame you if you use something that works)
 # Create your own clone of the Git repository: <code>https://github.com/slothsoft/tetris-challenge.git</code> and import the project <code>tetris</code>

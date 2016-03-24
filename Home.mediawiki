@@ -6,8 +6,8 @@ __TOC__
 
 = Getting Started =
 
-# Prepare an IDE of your choosing (I'm using [http://www.eclipse.org/ Eclipse], but honestly I can't blame you if you use something that works)
-# Create your own clone of the Git repository: <code>https://github.com/slothsoft/tetris-challenge.git</code> and import the project
+# Prepare an IDE of your choosing (I'm using [http://www.eclipse.org/ Eclipse], but honestly I can't blame you if you use something that works); if you need help, look [[Setup#Eclipse|here]]
+# Create your own clone of the Git repository: <code>https://github.com/slothsoft/tetris-challenge.git</code> and import the project; if you need help, look [[Setup#Git|here]]
 # Create a new class that implements <code>StonePositioner</code> and put it into the folder <code>de.slothsoft.tetris.contrib</code> 
 
 <source lang="java">

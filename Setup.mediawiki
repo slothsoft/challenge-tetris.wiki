@@ -14,8 +14,10 @@ __TOC__
 # On the top right, click "Open Perspective" and choose the one named "Git"
 # Copy this repository's URL (<code>https://github.com/slothsoft/tetris-challenge.git</code>) directly into the "Git Repository" view
 # Click through the wizard until you can finish it, remember where the local copy is stored (last wizard page)
-# Navigate through the menu ''File'' -> ''Import''; select "Existing Maven Projects", then enter the path to your project on the next page; press "Finish"
-#: ''(When / if Eclipse gets Maven to work again (once upon a time that actually worked, I swear), you can just right click the project you want and press "Import Projects...".)''
+# The following steps depend heavily on your Eclipse:
+#* when / if Eclipse gets M2E to work again (once upon a time that actually worked, I swear), you can just right click ''tetris-challenge'' -> ''Working Tree'' and press "Import As Maven Project..."
+#* if you don't have the above menu option, you have to navigate through the main menu ''File'' -> ''Import''; select "Existing Maven Projects", then enter the path to your project on the next page; press "Finish"
+#* if all fails, you can use the Maven command <code>mvn eclipse:eclipse</code> to generate the project files, then import it as a standard Eclipse project
 # Move to the Java perspective (click "Open Perspective" again and choose the one named "Java")
 
 = Git =

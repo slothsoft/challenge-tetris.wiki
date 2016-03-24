@@ -20,6 +20,8 @@ __TOC__
 #* if all fails, you can use the Maven command <code>mvn eclipse:eclipse</code> to generate the project files, then import it as a standard Eclipse project
 # Move to the Java perspective (click "Open Perspective" again and choose the one named "Java")
 
+''The next steps are explained [[Home#Getting_Started|here]].''
+
 = Git =
 
 How to contribute your own AI or fix bugs:

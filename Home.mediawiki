@@ -7,7 +7,7 @@ __TOC__
 = Getting Started =
 
 # Prepare an IDE of your choosing (I'm using [http://www.eclipse.org/ Eclipse], but honestly I can't blame you if you use something that works); if you need help, look [[Setup#Eclipse|here]]
-# Create your own clone of the Git repository: <code>https://github.com/slothsoft/tetris-challenge.git</code> and import the project; if you need help, look [[Setup#Git|here]]
+# Create your own clone of the Git repository: <code>https://github.com/slothsoft/challenge-tetris.git</code> and import the project; if you need help, look [[Setup#Git|here]]
 # Create a new class that implements <code>StonePositioner</code> and put it into the folder <code>de.slothsoft.tetris.contrib</code> 
 
 <source lang="java">
@@ -45,7 +45,7 @@ Now that you have an AI of questionable usability, let's take a look at which cl
 
 These are the fundamental classes I used to create the application:
 
-[[http://slothsoft.de/media/images/wiki/tetris_overview.png]]
+[[https://github.com/slothsoft/tetris-challenge/wiki/tetris_overview.png]]
 
 The <code>Board</code> is the place where everything happens. <code>Stones</code> are similar to it in that they are made from <code>Blocks</code>, too. But in contrary to the <code>Board</code> they get dropped into the well. Both the <code>Board</code> and the current <code>Stone</code> are made public in the <code>StonePositioner.Context</code>, so that you can use it.
 

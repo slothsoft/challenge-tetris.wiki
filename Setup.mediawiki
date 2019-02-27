@@ -12,10 +12,10 @@ __TOC__
 # Start a Eclipse, create a new workspace
 # Close the welcome page
 # On the top right, click "Open Perspective" and choose the one named "Git"
-# Copy this repository's URL (<code>https://github.com/slothsoft/tetris-challenge.git</code>) directly into the "Git Repository" view
+# Copy this repository's URL (<code>https://github.com/slothsoft/challenge-tetris.git</code>) directly into the "Git Repository" view
 # Click through the wizard until you can finish it, remember where the local copy is stored (last wizard page)
 # The following steps depend heavily on your Eclipse:
-#* when / if Eclipse gets M2E to work again (once upon a time that actually worked, I swear), you can just right click ''tetris-challenge'' -> ''Working Tree'' and press "Import As Maven Project..."
+#* when / if Eclipse gets M2E to work again (once upon a time that actually worked, I swear), you can just right click ''challenge-tetris'' -> ''Working Tree'' and press "Import As Maven Project..."
 #* if you don't have the above menu option, you have to navigate through the main menu ''File'' -> ''Import''; select "Existing Maven Projects", then enter the path to your project on the next page; press "Finish"
 #* if all fails, you can use the Maven command <code>mvn eclipse:eclipse</code> to generate the project files, then import it as a standard Eclipse project
 # Move to the Java perspective (click "Open Perspective" again and choose the one named "Java")
@@ -27,7 +27,7 @@ __TOC__
 How to contribute your own AI or fix bugs:
 
 # Create a GitHub account
-# Go to the start page of the repository (<code>https://github.com/slothsoft/tetris-challenge</code>)
+# Go to the start page of the repository (<code>https://github.com/slothsoft/challenge-tetris</code>)
 # Click on "Fork" (top right) -> GitHub creates a copy of the repository in your account
 # Checkout, make changes, commit
 # Click "New pull request" (green button, center left in your repository)

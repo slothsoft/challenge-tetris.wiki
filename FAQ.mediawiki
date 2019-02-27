@@ -6,7 +6,7 @@ __TOC__
 
 = How Do I Move My Stones? =
 
-You have two options: you can either implement the [https://github.com/slothsoft/tetris-challenge/blob/master/src/main/java/de/slothsoft/tetris/StonePositioner.java StonePositioner] interface and request the move on the context:
+You have two options: you can either implement the [https://github.com/slothsoft/challenge-tetris/blob/master/src/main/java/de/slothsoft/tetris/StonePositioner.java StonePositioner] interface and request the move on the context:
 <source lang="java">
 public class MoveExamplePositioner implements StonePositioner {
 
@@ -19,7 +19,7 @@ public class MoveExamplePositioner implements StonePositioner {
 }
 </source>
 
-Or you could implement the [https://github.com/slothsoft/tetris-challenge/blob/master/src/main/java/de/slothsoft/tetris/PositionBasedStonePositioner.java PositionBasedStonePositioner] and just return a position:
+Or you could implement the [https://github.com/slothsoft/challenge-tetris/blob/master/src/main/java/de/slothsoft/tetris/PositionBasedStonePositioner.java PositionBasedStonePositioner] and just return a position:
 
 <source lang="java">
 public class MoveExamplePositioner implements PositionBasedStonePositioner{
